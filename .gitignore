@@ -1,0 +1,5 @@
+UIDiffCapture.app/
+*.app/
+*.dSYM/
+*.zip
+.DS_Store
